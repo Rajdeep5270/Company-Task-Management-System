@@ -1,0 +1,98 @@
+<%- include('../header')%>
+
+    <div class="p-10">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <div>
+                <h2 class="text-3xl font-extrabold text-slate-900">Employee Directory</h2>
+                <p class="text-slate-500 mt-1">Total Active Members: <span class="font-bold text-indigo-600">
+                        <%= allEmp.length %>
+                    </span>
+                </p>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="relative">
+                    <input type="text" placeholder="Search by name..."
+                        class="pl-4 pr-10 py-2.5 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 bg-white text-sm w-64 shadow-sm">
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-3">
+
+            <% allEmp.map(emp=> { %>
+                <div
+                    class="bg-white p-4 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition group flex flex-col md:flex-row md:items-center justify-between gap-4">
+
+                    <div class="flex items-center gap-4 min-w-[280px]">
+                        <img src="https://ui-avatars.com/api/?name=Sarah+Chen&background=6366f1&color=fff"
+                            class="w-14 h-14 rounded-xl object-cover border border-slate-100 shadow-sm">
+                        <div>
+                            <h3
+                                class="font-bold text-slate-800 text-lg leading-tight group-hover:text-indigo-600 transition">
+                                <%= emp.fname %>
+                                    <%= emp.lname %>
+                            </h3>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-12 flex-grow">
+                        <div class="flex items-center gap-2 text-slate-600">
+                            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                </path>
+                            </svg>
+                            <span class="text-sm">
+                                <%= emp.email %>
+                            </span>
+                        </div>
+                        <div class="flex items-center gap-2 text-slate-600">
+                            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            <span class="text-sm">
+                                <%= emp.phone %>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="hidden md:flex items-center min-w-[120px]">
+                        <span
+                            class="px-3 py-1 rounded-lg text-[10px] font-bold uppercase tracking-wider bg-slate-100 text-slate-600 border border-slate-200">
+                            <%= emp.role %>
+                        </span>
+                    </div>
+
+                    <div
+                        class="flex items-center justify-between md:justify-end gap-6 border-t md:border-t-0 pt-3 md:pt-0">
+
+                        <div class="flex items-center gap-2">
+                            <button title="Edit Employee"
+                                class="p-2 text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 rounded-lg transition">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z">
+                                    </path>
+                                </svg>
+                            </button>
+                            <button title="Remove"
+                                class="p-2 text-slate-400 hover:text-red-600 hover:bg-red-50 rounded-lg transition">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path
+                                        d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16">
+                                    </path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <% }) %>
+
+        </div>
+    </div>
+    </main>
+    </body>
+
+    </html>

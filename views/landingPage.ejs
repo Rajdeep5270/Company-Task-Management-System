@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Company Task Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-slate-50 font-sans antialiased">
+
+    <nav class="flex items-center justify-between px-8 py-6 bg-white shadow-sm">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center">
+                <span class="text-white font-bold">T</span>
+            </div>
+            <span class="text-xl font-bold text-slate-800 tracking-tight">TaskFlow</span>
+        </div>
+        <div>
+            <a href="/auth/loginPage"
+                class="ml-2 px-6 py-2.5 bg-indigo-600 text-white rounded-full font-semibold hover:bg-indigo-700 shadow-md transition">Get
+                Started</a>
+        </div>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-8 py-20 lg:py-32 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+            <span
+                class="inline-block px-4 py-1.5 mb-6 text-sm font-semibold tracking-wide text-indigo-700 uppercase bg-indigo-100 rounded-full">
+                New: Team Analytics 2.0
+            </span>
+            <h1 class="text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+                Manage tasks <span class="text-indigo-600">effortlessly</span> for your whole team.
+            </h1>
+            <p class="mt-6 text-lg text-slate-600 leading-relaxed max-w-lg">
+                Stop losing track of deadlines. TaskFlow brings your company projects, internal communication, and
+                progress tracking into one clean interface.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                <a href="/auth/loginPage">
+                    <button
+                        class="px-8 py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-slate-800 transition shadow-lg">
+                        Create Workspace
+                    </button>
+                </a>
+                <a href="/auth/loginPage">
+                    <button
+                        class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-xl font-bold hover:bg-slate-50 transition">
+                        Watch Demo
+                    </button>
+                </a>
+            </div>
+        </div>
+
+        <div class="relative">
+            <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl blur opacity-20">
+            </div>
+            <div class="relative bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden p-4">
+                <div class="flex items-center gap-2 mb-4 border-b pb-3">
+                    <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                </div>
+                <div class="space-y-3">
+                    <div class="h-12 bg-slate-50 rounded-lg flex items-center px-4 justify-between">
+                        <div class="w-1/2 h-3 bg-slate-200 rounded"></div>
+                        <div
+                            class="w-12 h-6 bg-green-100 text-green-700 text-[10px] flex items-center justify-center rounded font-bold uppercase">
+                            Done</div>
+                    </div>
+                    <div
+                        class="h-12 bg-slate-50 rounded-lg flex items-center px-4 justify-between border-l-4 border-indigo-500">
+                        <div class="w-2/3 h-3 bg-slate-200 rounded"></div>
+                        <div
+                            class="w-12 h-6 bg-indigo-100 text-indigo-700 text-[10px] flex items-center justify-center rounded font-bold uppercase">
+                            Active</div>
+                    </div>
+                    <div class="h-12 bg-slate-50 rounded-lg flex items-center px-4 justify-between">
+                        <div class="w-1/3 h-3 bg-slate-200 rounded"></div>
+                        <div
+                            class="w-12 h-6 bg-slate-200 text-slate-500 text-[10px] flex items-center justify-center rounded font-bold uppercase">
+                            Todo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-white py-24">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-slate-900">Built for internal productivity</h2>
+                <p class="text-slate-500 mt-2">Everything you need to ship projects faster.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50/50 hover:border-indigo-200 transition">
+                    <div
+                        class="w-12 h-12 bg-indigo-600 rounded-lg mb-6 flex items-center justify-center shadow-indigo-200 shadow-lg">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Real-time Updates</h3>
+                    <p class="text-slate-600">See task movements as they happen. No page refreshes required for status
+                        changes.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50/50 hover:border-indigo-200 transition">
+                    <div
+                        class="w-12 h-12 bg-indigo-600 rounded-lg mb-6 flex items-center justify-center shadow-indigo-200 shadow-lg">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Team Analytics</h3>
+                    <p class="text-slate-600">Visualize bottlenecks and track completion rates with built-in reporting
+                        tools.</p>
+                </div>
+
+                <div class="p-8 rounded-2xl border border-slate-100 bg-slate-50/50 hover:border-indigo-200 transition">
+                    <div
+                        class="w-12 h-12 bg-indigo-600 rounded-lg mb-6 flex items-center justify-center shadow-indigo-200 shadow-lg">
+                        <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Secure Access</h3>
+                    <p class="text-slate-600">Role-based permissions ensure that sensitive company data stays in the
+                        right hands.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 px-8 text-center">
+        <p>&copy; 2026 TaskFlow Internal Systems. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
